@@ -1,0 +1,11 @@
+tuplex = ("tuple",False,5.9, 4)
+print(tuplex)
+tup = (4,6,2,5,3,6,2)
+print(tup)
+tup = tup + (9,)
+print(tup)
+tuple1 = (50,94,12,94,20,50)
+print(tuple1.count(50))
+tu = (2,4,2,5,3,6,7,8,9,4,0,23,8)
+_slice = tu[3:5]
+print(_slice)
