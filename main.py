@@ -1,14 +1,12 @@
-tuplex = (1,2,3,3,2,1)
-def new(tuplex):
-    e = len(tuplex)-1
-    s = 0
-    while (s<e):
-        if (tuplex[s]!=tuplex[e]):
-            return False
-        s+=1
-        e-=1
-    return True
-if(new(tuplex)):
-    print("tuple is a flip flop")
+wheather =(1,0,0,0,1,1,0)
+sunny = 0
+rainy = 0
+for i in range (0,7):
+    if (wheather[i]) == 0:
+        rainy+=1
+    else:
+        sunny+=1
+if (sunny>rainy):
+    print("Good Wheather")
 else:
-    print("the tuple is not a flip flop")
+    print("Bad Wheather")
